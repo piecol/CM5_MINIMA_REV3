@@ -1,0 +1,23 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "fcf25b20-d90b-4a1b-84e3-03b2e2286d48")
+	(paper "A4")
+	(title_block
+		(title "CM5 MINIMA")
+		(company "Pierluigi Colangeli")
+	)
+	(lib_symbols)
+	(text "MR\n- Added fan control to shutdown the CM5 heatsink fan when CM5 is shut down"
+		(exclude_from_sim no)
+		(at 23.876 27.178 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "67f0af43-a729-4755-96d8-b3e119684342")
+	)
+)

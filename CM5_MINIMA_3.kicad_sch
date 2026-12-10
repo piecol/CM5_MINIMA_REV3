@@ -2925,17 +2925,6 @@
 		)
 		(uuid fe9073df-3651-445a-a7f6-ec69a0b316ec)
 	)
-	(text "CHANGE LOG\n\n- swapped sensors' I2C from MIPI0 to I2C1 (IO56-58)"
-		(exclude_from_sim no)
-		(at 17.018 134.112 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3ed2ee35-bff2-4e35-a33b-298f7a3aa87b")
-	)
 	(text "GPIO Voltage select\n"
 		(exclude_from_sim no)
 		(at 203.962 25.4 0)
@@ -3150,7 +3139,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 90.17) (xy 214.63 90.17)
+			(xy 173.99 93.98) (xy 214.63 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3300,7 +3289,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 77.47) (xy 214.63 77.47)
+			(xy 173.99 81.28) (xy 214.63 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3380,13 +3369,23 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 87.63) (xy 214.63 87.63)
+			(xy 173.99 91.44) (xy 214.63 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "51a07e46-2f1d-4dfe-b769-0b33219b856e")
+	)
+	(wire
+		(pts
+			(xy 199.39 60.96) (xy 214.63 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5501a90e-2dce-4dda-b1a8-deb8aa3ebd20")
 	)
 	(wire
 		(pts
@@ -3430,7 +3429,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 71.12) (xy 214.63 71.12)
+			(xy 173.99 74.93) (xy 214.63 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3520,7 +3519,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 62.23) (xy 214.63 62.23)
+			(xy 173.99 66.04) (xy 214.63 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3540,7 +3539,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 80.01) (xy 214.63 80.01)
+			(xy 173.99 83.82) (xy 214.63 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3580,7 +3579,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 82.55) (xy 214.63 82.55)
+			(xy 173.99 86.36) (xy 214.63 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3680,7 +3679,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 74.93) (xy 214.63 74.93)
+			(xy 173.99 78.74) (xy 214.63 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3840,7 +3839,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 85.09) (xy 214.63 85.09)
+			(xy 173.99 88.9) (xy 214.63 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3870,7 +3869,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 64.77) (xy 214.63 64.77)
+			(xy 173.99 68.58) (xy 214.63 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4040,7 +4039,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 68.58) (xy 214.63 68.58)
+			(xy 173.99 72.39) (xy 214.63 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4057,6 +4056,26 @@
 			(type default)
 		)
 		(uuid "fc62caf2-0697-4e5a-965a-b3d6e3aca359")
+	)
+	(label "CM5_VBUS_EN"
+		(at 199.39 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0921c4d7-b6f9-4c99-ab2d-ea2599fb4d08")
+	)
+	(label "CM5_VBUS_EN"
+		(at 107.95 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "342432f6-4623-45b0-830a-e98e6fd29939")
 	)
 	(label "CC2"
 		(at 116.84 52.07 0)
@@ -7622,7 +7641,7 @@
 			)
 		)
 		(pin "MOSI_GPIO20" input
-			(at 173.99 74.93 0)
+			(at 173.99 78.74 0)
 			(uuid "e0fe2133-2b46-4421-a302-735edd1ff09b")
 			(effects
 				(font
@@ -7632,7 +7651,7 @@
 			)
 		)
 		(pin "SCLK_GPIO21" input
-			(at 173.99 80.01 0)
+			(at 173.99 83.82 0)
 			(uuid "4f6e7f44-abed-49a2-8cb9-59d3130613ee")
 			(effects
 				(font
@@ -7642,7 +7661,7 @@
 			)
 		)
 		(pin "MISO_GPIO19" input
-			(at 173.99 77.47 0)
+			(at 173.99 81.28 0)
 			(uuid "f4268de5-a4fd-4743-b8dc-87eda16b17e1")
 			(effects
 				(font
@@ -7652,7 +7671,7 @@
 			)
 		)
 		(pin "RST_GPIO27" input
-			(at 173.99 87.63 0)
+			(at 173.99 91.44 0)
 			(uuid "a10fe9a6-cc50-4987-bbb4-2d036eef3071")
 			(effects
 				(font
@@ -7662,7 +7681,7 @@
 			)
 		)
 		(pin "DC_GPI25" input
-			(at 173.99 90.17 0)
+			(at 173.99 93.98 0)
 			(uuid "bd6f7f81-d0e9-4d51-a44b-21421a9a466a")
 			(effects
 				(font
@@ -7682,7 +7701,7 @@
 			)
 		)
 		(pin "PI_nLED_PWR" output
-			(at 173.99 68.58 0)
+			(at 173.99 72.39 0)
 			(uuid "dcaf8e0c-90af-48c7-a074-7a93a6318705")
 			(effects
 				(font
@@ -7692,7 +7711,7 @@
 			)
 		)
 		(pin "nLED_ACTIVITY" output
-			(at 173.99 71.12 0)
+			(at 173.99 74.93 0)
 			(uuid "d69cab3f-4d97-4869-a1dd-72193109070e")
 			(effects
 				(font
@@ -7712,7 +7731,7 @@
 			)
 		)
 		(pin "BL_GPIO24" input
-			(at 173.99 85.09 0)
+			(at 173.99 88.9 0)
 			(uuid "6042f950-d555-4c94-8683-dde3b1de9193")
 			(effects
 				(font
@@ -7722,7 +7741,7 @@
 			)
 		)
 		(pin "CS_GPIO18" input
-			(at 173.99 82.55 0)
+			(at 173.99 86.36 0)
 			(uuid "7915b8a5-08c0-4609-bb85-4cde118b0cf4")
 			(effects
 				(font
@@ -7732,7 +7751,7 @@
 			)
 		)
 		(pin "SCL1_IO3" input
-			(at 173.99 64.77 0)
+			(at 173.99 68.58 0)
 			(uuid "fef14ee0-ab23-4db0-ad53-b14e2d6f299c")
 			(effects
 				(font
@@ -7742,7 +7761,7 @@
 			)
 		)
 		(pin "SDA1_IO2" input
-			(at 173.99 62.23 0)
+			(at 173.99 66.04 0)
 			(uuid "21a66c99-5c5a-47be-aff0-de857049fa49")
 			(effects
 				(font
@@ -7761,7 +7780,7 @@
 	)
 	(sheet
 		(at 214.63 46.355)
-		(size 20.32 46.355)
+		(size 20.32 48.895)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -7787,7 +7806,7 @@
 			)
 		)
 		(property "Sheetfile" "IO.kicad_sch"
-			(at 214.63 93.2946 0)
+			(at 214.63 95.8346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7807,7 +7826,7 @@
 			)
 		)
 		(pin "SDA" bidirectional
-			(at 214.63 62.23 180)
+			(at 214.63 66.04 180)
 			(uuid "da8d5f7c-325c-4c8d-bc03-a1b6dc45ae58")
 			(effects
 				(font
@@ -7817,7 +7836,7 @@
 			)
 		)
 		(pin "SCL" input
-			(at 214.63 64.77 180)
+			(at 214.63 68.58 180)
 			(uuid "48413031-b1de-4da6-9d44-f8d0ae2fd895")
 			(effects
 				(font
@@ -7857,7 +7876,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 214.63 74.93 180)
+			(at 214.63 78.74 180)
 			(uuid "8e2db40d-81da-4b95-8cda-c7d059974d2e")
 			(effects
 				(font
@@ -7867,7 +7886,7 @@
 			)
 		)
 		(pin "MISO" input
-			(at 214.63 77.47 180)
+			(at 214.63 81.28 180)
 			(uuid "dfabb766-d811-4ca5-b204-3ca2c2277bc5")
 			(effects
 				(font
@@ -7877,7 +7896,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 214.63 80.01 180)
+			(at 214.63 83.82 180)
 			(uuid "7de8f33a-2451-4f5a-8910-c4bc77b8412c")
 			(effects
 				(font
@@ -7887,7 +7906,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 214.63 82.55 180)
+			(at 214.63 86.36 180)
 			(uuid "943689e5-7599-43c5-a72c-a7d3da3dba13")
 			(effects
 				(font
@@ -7897,7 +7916,7 @@
 			)
 		)
 		(pin "BL" input
-			(at 214.63 85.09 180)
+			(at 214.63 88.9 180)
 			(uuid "6a3d15ec-2be1-4999-81c7-e24ef1ece648")
 			(effects
 				(font
@@ -7907,7 +7926,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 214.63 87.63 180)
+			(at 214.63 91.44 180)
 			(uuid "69559e2b-026b-4c0f-922a-3718e778ed82")
 			(effects
 				(font
@@ -7917,7 +7936,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 214.63 90.17 180)
+			(at 214.63 93.98 180)
 			(uuid "27bd4861-ab72-4eb7-a679-aa7772e4eaf8")
 			(effects
 				(font
@@ -7927,7 +7946,7 @@
 			)
 		)
 		(pin "nPWR_LED" input
-			(at 214.63 68.58 180)
+			(at 214.63 72.39 180)
 			(uuid "8ec7feac-9c6c-403f-89ef-5aea22d75a23")
 			(effects
 				(font
@@ -7937,8 +7956,18 @@
 			)
 		)
 		(pin "nLED_ACTIVITY" input
-			(at 214.63 71.12 180)
+			(at 214.63 74.93 180)
 			(uuid "8539b99d-0072-4a37-95c6-cd07bbcf6459")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN_ONOFF" input
+			(at 214.63 60.96 180)
+			(uuid "5041085f-c8f1-4ac1-93ce-4750ffa7942f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8171,6 +8200,48 @@
 			(project "CM5_MINIMA_3"
 				(path "/b33e81d6-18a9-4b9d-a239-76a7c253462f"
 					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 19.05 168.91)
+		(size 36.83 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e8f6cba1-ecd9-4ac0-9d31-d0f89f351358")
+		(property "Sheetname" "change_log"
+			(at 19.05 168.1984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "change_log.kicad_sch"
+			(at 19.05 184.7346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "CM5_MINIMA_3"
+				(path "/b33e81d6-18a9-4b9d-a239-76a7c253462f"
+					(page "9")
 				)
 			)
 		)
